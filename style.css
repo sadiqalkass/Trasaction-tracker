@@ -1,0 +1,156 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* General style */
+body {
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Dashboard */
+.dashboard {
+  width: 90%;
+  max-width: 800px;
+}
+
+.welcome-section {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+}
+
+.welcome-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+.welcome-section {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+}
+
+.welcome-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+
+.summary-card {
+  flex: 1;
+  padding: 1.5rem;
+  border-radius: 14px;
+  color: white;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.summary-card h3 {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.summary-card p {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+
+.income-card {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.expense-card {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+/* trasacti */
+
+.transactions {
+  margin-top: 1rem;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}

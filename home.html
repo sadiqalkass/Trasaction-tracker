@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>Dashboard</h1>
+
+        <div class="welcome-section">
+            <div>
+                <h2 id="greeting">Welcome back 👋</h2>
+                <p class="subtitle">Track your income, control your expenses, grow your balance.</p>
+            </div>
+        </div>
+
+
+        <div class="summary">
+            <div class="summary-card income-card">
+                <h3>Total Income</h3>
+                <p id="totalIncome" class="income">$0</p>
+            </div>
+
+            <div class="summary-card expense-card">
+                <h3>Total Expense</h3>
+                <p id="totalExpense" class="expense">$0</p>
+            </div>
+
+            <div class="summary-card balance-card">
+                <h3>Balance</h3>
+                <p id="balance" class="balance">$0</p>
+            </div>
+        </div>
+
+
+        <button onclick="location.href='tracker.html'">
+            Add / View Transactions
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

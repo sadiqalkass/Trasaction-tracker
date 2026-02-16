@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Transactions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <h1>Add Transaction</h1>
+
+    <form id="transactionForm">
+      <input type="number" id="amount" placeholder="Amount" required>
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button type="submit">Add Transaction</button>
+    </form>
+
+    <div class="transactions" id="transactionList"></div>
+
+    <button onclick="location.href='home.html'">
+      Back to Dashboard
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
